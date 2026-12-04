@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MellisLab · Laboratório Veterinário em Caxias do Sul, Santa Cruz do Sul e Porto Alegre</title>
+<meta name="description" content="Laboratório veterinário completo, com ISO/IEC 17025, IA na leitura de lâminas, quimioluminescência e PCR Real Time. Atende mais de 420 clínicas e hospitais na Serra Gaúcha.">
+<meta property="og:title" content="MellisLab · Laboratório Veterinário">
+<meta property="og:description" content="Diagnóstico veterinário com respaldo técnico de ponta a ponta. ISO/IEC 17025.">
+<meta property="og:image" content="fotos/02_DSxqaYqCSew.jpg">
+<meta property="og:url" content="https://mellislab.com.br/">
+<link rel="canonical" href="https://mellislab.com.br/">
+<meta name="theme-color" content="#06182B">
+<link rel="icon" href="logo_instagram.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MedicalBusiness","name":"MellisLab","legalName":"Mellis Serviços Veterinários Ltda.","url":"https://mellislab.com.br/","telephone":"+55 54 3021-6344","email":"contato@mellislab.com.br","address":{"@type":"PostalAddress","streetAddress":"Rua Mariano Mazzochi, 1154, Cruzeiro","addressLocality":"Caxias do Sul","addressRegion":"RS","addressCountry":"BR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:30","closes":"12:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"13:30","closes":"18:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"12:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"13:30","closes":"16:00"}],"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"157"},"sameAs":["https://www.instagram.com/mellislab/"]}</script>
+<style>
+:root{--night:#06182B;--night-2:#0B2440;--blue:#0263A6;--blue-2:#0D5A97;--navy:#1D4A8F;--sky:#B6D4E1;--ice:#E5F5F9;--or:#F96E03;--gr:#4F4F4F;--ink:#0A1E33;--muted:#4F6075;--line:rgba(10,30,51,.1);
+--s:"Manrope",system-ui,sans-serif;--m:"IBM Plex Mono",ui-monospace,monospace;--i:"Instrument Serif",Georgia,serif;--ease:cubic-bezier(.2,.7,.1,1);--pad:clamp(72px,11vw,150px);--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--s);color:var(--ink);background:#fff;font-size:17px;line-height:1.6;overflow-x:hidden}
+img,video{display:block;max-width:100%}a{color:inherit}button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1220px,calc(100% - 40px));margin-inline:auto}
+.mono{font-family:var(--m)}
+.lbl{font:500 .74rem/1 var(--m);letter-spacing:.08em;text-transform:uppercase;color:var(--blue);display:inline-flex;gap:10px;align-items:center}
+.lbl::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--or)}
+h2.h{font:800 clamp(2.1rem,5.4vw,3.9rem)/1.02 var(--s);letter-spacing:-.04em;margin-top:18px;max-width:18ch}
+h2.h em{font:400 1.08em/1 var(--i);font-style:italic;letter-spacing:-.01em;color:var(--blue)}
+.lede{color:var(--muted);font-size:clamp(1rem,1.5vw,1.1rem);max-width:54ch;margin-top:18px}
+.sec{padding:var(--pad) 0;position:relative}
+.ph{display:flex;align-items:flex-end;padding:16px;background:repeating-linear-gradient(-45deg,rgba(2,99,166,.05) 0 10px,rgba(2,99,166,.1) 10px 20px),var(--ice);border:1.5px dashed rgba(2,99,166,.35);color:var(--blue-2);font:500 .78rem/1.35 var(--m)}
+.chip{display:inline-block;font:500 .72rem/1 var(--m);border:1px dashed currentColor;border-radius:6px;padding:6px 8px;opacity:.9}
+
+.hd{position:fixed;inset:0 0 auto;z-index:50;padding:14px 0;transition:all .4s var(--ease)}
+.hd.sm{background:rgba(6,24,43,.86);backdrop-filter:blur(14px) saturate(160%);-webkit-backdrop-filter:blur(14px) saturate(160%);padding:8px 0;box-shadow:0 1px 0 rgba(182,212,225,.12)}
+.hd-in{display:flex;align-items:center;gap:14px;width:min(1260px,calc(100% - 28px));margin:auto}
+.hd-logo img{height:40px;width:auto}
+.nav{display:none;margin-left:auto;gap:2px}
+.nav a{color:#DCEBF3;text-decoration:none;font-weight:600;font-size:.88rem;padding:9px 12px;border-radius:8px;transition:background .25s}
+.nav a:hover{background:rgba(182,212,225,.12)}
+.hd-cta{margin-left:auto;display:inline-flex;gap:8px;align-items:center;background:#fff;color:var(--night);font-weight:800;font-size:.84rem;padding:11px 15px;border-radius:10px;text-decoration:none;white-space:nowrap;transition:transform .2s}
+.hd-cta:hover{transform:translateY(-1px)}
+.hd-cta i{width:8px;height:8px;border-radius:50%;background:#25D366;box-shadow:0 0 0 4px rgba(37,211,102,.25)}
+@media(min-width:1060px){.nav{display:flex}.hd-cta{margin-left:10px}}
+@media(max-width:400px){.hd-logo img{height:32px}}
+
+.hero{position:relative;min-height:100svh;background:var(--night);color:#fff;overflow:hidden;display:flex;align-items:flex-end;isolation:isolate}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-3;filter:saturate(.7) hue-rotate(-8deg)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,rgba(6,24,43,.65),rgba(6,24,43,.35) 40%,rgba(6,24,43,.92) 85%),linear-gradient(90deg,rgba(6,24,43,.85),rgba(6,24,43,.1) 75%);mix-blend-mode:normal}
+#cells{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.hero-in{padding:130px 0 40px}
+.hero .lbl{color:var(--sky)}
+.hero h1{font:800 clamp(2.5rem,7vw,5rem)/.98 var(--s);letter-spacing:-.05em;max-width:15ch;margin-top:20px}
+.hero h1 em{font:400 1.06em/1 var(--i);font-style:italic;color:var(--sky);letter-spacing:-.01em}
+.hero p.sub{color:rgba(220,235,243,.86);max-width:48ch;margin-top:20px;font-size:clamp(1rem,1.6vw,1.15rem)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:10px;justify-content:center;font-weight:800;font-size:.95rem;padding:15px 22px;border-radius:12px;text-decoration:none;border:1.5px solid transparent;transition:transform .25s var(--ease),background .3s,box-shadow .3s}
+.btn-or{background:var(--or);color:#fff;box-shadow:0 14px 34px -14px rgba(249,110,3,.9)}
+.btn-or:hover{transform:translateY(-2px)}
+.btn-gl{border-color:rgba(182,212,225,.35);color:#fff;background:rgba(182,212,225,.08);backdrop-filter:blur(8px)}
+.btn-gl:hover{background:rgba(182,212,225,.16)}
+.btn-bl{background:var(--blue);color:#fff}.btn-bl:hover{background:var(--navy);transform:translateY(-2px)}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);margin-top:44px;border-top:1px solid rgba(182,212,225,.2)}
+.kpi{padding:18px 12px 0 0}
+.kpi b{display:block;font:600 clamp(1.6rem,5vw,3rem)/1 var(--m);letter-spacing:-.04em;color:#fff;font-variant-numeric:tabular-nums}
+@media(max-width:600px){.kpis{grid-template-columns:1fr 1fr}.kpi:last-child{grid-column:1/-1}}
+.kpi span{display:block;margin-top:8px;font-size:.8rem;color:rgba(220,235,243,.72);line-height:1.35;max-width:22ch}
+.ilus{position:absolute;right:16px;top:86px;font:500 .64rem/1 var(--m);letter-spacing:.08em;text-transform:uppercase;color:rgba(220,235,243,.5)}
+
+.trust{background:var(--night-2);color:#DCEBF3;padding:22px 0;overflow:hidden;border-top:1px solid rgba(182,212,225,.12)}
+.trust-t{display:flex;gap:44px;white-space:nowrap;animation:mq 30s linear infinite;width:max-content}
+.trust-t span{font:500 .86rem/1 var(--m);letter-spacing:.04em;display:inline-flex;align-items:center;gap:44px;opacity:.85}
+.trust-t span::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--or)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+.pillars{display:grid;gap:12px;margin-top:clamp(40px,6vw,64px)}
+.pl{border:1px solid var(--line);border-radius:var(--r);padding:28px 24px;position:relative;overflow:hidden;background:#fff;transition:border-color .4s,transform .5s var(--ease),box-shadow .5s}
+.pl:hover{border-color:rgba(2,99,166,.45);transform:translateY(-4px);box-shadow:0 30px 60px -40px rgba(2,99,166,.6)}
+.pl .n{font:500 .78rem/1 var(--m);color:var(--or)}
+.pl h3{font:800 1.3rem/1.2 var(--s);letter-spacing:-.02em;margin:22px 0 10px;color:var(--night)}
+.pl p{color:var(--muted);font-size:.95rem}
+.pl::after{content:"";position:absolute;left:0;top:0;height:3px;width:0;background:linear-gradient(90deg,var(--blue),var(--sky));transition:width .7s var(--ease)}
+.pl:hover::after,.pl.in::after{width:100%}
+@media(min-width:760px){.pillars{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1100px){.pillars{grid-template-columns:repeat(4,1fr)}}
+
+.tech{background:var(--night);color:#fff;overflow:hidden}
+.tech .h{color:#fff}.tech .h em{color:var(--sky)}.tech .lede{color:rgba(220,235,243,.72)}.tech .lbl{color:var(--sky)}
+.tgrid{display:grid;gap:12px;margin-top:clamp(40px,6vw,64px)}
+.tc{border-radius:var(--r);background:linear-gradient(180deg,rgba(182,212,225,.08),rgba(182,212,225,.02));border:1px solid rgba(182,212,225,.14);overflow:hidden;display:flex;flex-direction:column;transition:border-color .4s}
+.tc:hover{border-color:rgba(182,212,225,.4)}
+.tc .img{aspect-ratio:16/10;overflow:hidden;background:#0d2a48}
+.tc .img img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.tc:hover .img img{transform:scale(1.05)}
+.tc .b{padding:22px}
+.tc .tag{font:500 .7rem/1 var(--m);letter-spacing:.06em;text-transform:uppercase;color:var(--or)}
+.tc h3{font:800 1.3rem/1.2 var(--s);letter-spacing:-.02em;margin:12px 0 8px}
+.tc p{font-size:.94rem;color:rgba(220,235,243,.75)}
+.tc.big .img{aspect-ratio:16/11}
+.mascot{display:flex;gap:10px;align-items:center;margin-top:16px;padding:10px;border-radius:12px;background:rgba(249,110,3,.1);border:1px solid rgba(249,110,3,.25)}
+.mascot img{width:52px;height:52px;border-radius:10px;object-fit:cover}
+.mascot span{font-size:.82rem;color:#FFD8B8}
+@media(min-width:800px){.tgrid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1100px){.tgrid{grid-template-columns:repeat(6,1fr)}.tc{grid-column:span 2}.tc.big{grid-column:span 3}}
+
+.exams{display:grid;gap:16px;margin-top:clamp(40px,6vw,64px)}
+.ex-list{border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.ex-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 22px;border-bottom:1px solid var(--line);font-weight:700}
+.ex-row:last-child{border-bottom:0}
+.ex-row span{font:500 .74rem/1 var(--m);color:var(--muted);text-align:right}
+.equi{border-radius:var(--r);background:linear-gradient(150deg,var(--blue),var(--navy));color:#fff;padding:clamp(26px,4vw,40px);display:flex;flex-direction:column;justify-content:space-between;gap:24px;position:relative;overflow:hidden}
+.equi h3{font:800 clamp(1.8rem,4vw,2.6rem)/1 var(--s);letter-spacing:-.04em}
+.equi p{color:rgba(255,255,255,.85);margin-top:12px}
+.seal{display:inline-flex;align-items:center;gap:12px;padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);font:500 .8rem/1.3 var(--m);width:fit-content}
+.seal b{font:600 1.1rem/1 var(--m)}
+@media(min-width:900px){.exams{grid-template-columns:1.2fr .8fr}}
+
+.flow{display:grid;gap:0;margin-top:clamp(40px,6vw,64px);counter-reset:f;border-top:1px solid var(--line)}
+.fs{display:grid;grid-template-columns:56px 1fr;gap:14px;align-content:start;padding:26px 0;border-bottom:1px solid var(--line);position:relative}
+.fs::before{counter-increment:f;content:counter(f,decimal-leading-zero);font:500 1rem/1 var(--m);color:var(--blue);padding-top:4px}
+.fs h3{font:800 1.25rem/1.2 var(--s);letter-spacing:-.02em}
+.fs p{color:var(--muted);font-size:.96rem;margin-top:6px;max-width:60ch}
+.fs .chip{margin-top:10px;color:var(--blue-2)}
+@media(min-width:1000px){.flow{grid-template-columns:repeat(4,1fr);border:0;gap:14px}.fs{grid-template-columns:1fr;border:1px solid var(--line);border-radius:var(--r);padding:26px 22px}}
+
+.units{background:var(--ice)}
+.ugrid{display:grid;gap:16px;margin-top:clamp(40px,6vw,64px);align-items:stretch}
+.map{position:relative;border-radius:var(--r);background:var(--night);overflow:hidden;aspect-ratio:600/420}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.pin{fill:var(--or)}
+.pin-r{fill:none;stroke:var(--or);stroke-width:1.5;transform-origin:center;transform-box:fill-box;animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{0%{transform:scale(.4);opacity:1}100%{transform:scale(2.6);opacity:0}}
+.map text{font:600 13px var(--s);fill:#fff}
+.map text.s{font:500 10px var(--m);fill:var(--sky)}
+.ulist{display:grid;gap:12px}
+.u{background:#fff;border-radius:var(--r);padding:22px 22px 20px;border:1px solid var(--line)}
+.u .t{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.u h3{font:800 1.25rem/1.2 var(--s);letter-spacing:-.02em}
+.u .t span{font:500 .7rem/1 var(--m);color:var(--or);text-transform:uppercase;letter-spacing:.06em}
+.u p{color:var(--muted);font-size:.94rem;margin-top:8px}
+.u .chip{margin-top:10px;color:var(--blue-2)}
+@media(min-width:960px){.ugrid{grid-template-columns:1.1fr .9fr}}
+
+.rev{display:grid;gap:12px;margin-top:clamp(40px,6vw,64px)}
+.score{background:var(--night);color:#fff;border-radius:var(--r);padding:30px 26px;display:flex;flex-direction:column;justify-content:space-between;min-height:240px}
+.score b{font:600 clamp(4rem,11vw,6.4rem)/.9 var(--m);letter-spacing:-.06em}
+.score .st{color:#FFC14D;letter-spacing:3px;font-size:1.2rem;margin-top:8px}
+.score small{color:rgba(220,235,243,.75);font-size:.9rem}
+.q{border-radius:var(--r);min-height:200px}
+@media(min-width:900px){.rev{grid-template-columns:1fr 1fr 1fr 1fr}}
+
+.team{display:grid;gap:12px;margin-top:clamp(40px,6vw,64px);grid-template-columns:repeat(2,1fr)}
+.team .ph{aspect-ratio:4/5;border-radius:var(--r)}
+.team figure{border-radius:var(--r);overflow:hidden;position:relative;aspect-ratio:4/5}
+.team figure img{width:100%;height:100%;object-fit:cover}
+.team figcaption{position:absolute;left:10px;right:10px;bottom:10px;background:rgba(6,24,43,.72);backdrop-filter:blur(6px);color:#fff;font-size:.78rem;padding:9px 11px;border-radius:10px;line-height:1.35}
+@media(min-width:900px){.team{grid-template-columns:repeat(4,1fr)}}
+
+.contact{background:var(--night);color:#fff}
+.contact .h{color:#fff}.contact .h em{color:var(--sky)}.contact .lbl{color:var(--sky)}
+.cgrid{display:grid;gap:16px;margin-top:clamp(40px,6vw,64px)}
+.cc{border-radius:var(--r);border:1px solid rgba(182,212,225,.16);background:rgba(182,212,225,.05);padding:clamp(24px,3.4vw,34px)}
+.cc h3{font:800 1.3rem/1.2 var(--s);margin-bottom:14px}
+.rows a,.rows div{display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid rgba(182,212,225,.12);text-decoration:none;font-weight:600;font-size:.95rem}
+.rows span{font:500 .84rem/1.4 var(--m);color:var(--sky);text-align:right;word-break:break-word}
+.rows a:hover span{color:#fff}
+.facade{border-radius:var(--r);overflow:hidden;position:relative;min-height:320px}
+.facade img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.facade span{position:absolute;left:12px;bottom:12px;background:rgba(6,24,43,.75);backdrop-filter:blur(6px);font:500 .74rem/1 var(--m);padding:8px 10px;border-radius:8px}
+@media(min-width:960px){.cgrid{grid-template-columns:1fr 1fr .9fr}}
+
+.ft{background:#030E1A;color:rgba(220,235,243,.7);padding:56px 0 110px;text-align:center}
+.ft img{height:44px;margin:0 auto 18px}
+.ft p{font-size:.88rem}
+.ft a{color:var(--sky);text-decoration:none}
+.credit{margin-top:28px;padding-top:18px;border-top:1px solid rgba(182,212,225,.1);font-size:.76rem;opacity:.65}
+
+.wa{position:fixed;right:16px;bottom:16px;z-index:60;display:flex;align-items:center;gap:10px;padding:9px 18px 9px 9px;border-radius:14px;background:#fff;color:var(--night);text-decoration:none;box-shadow:0 16px 40px -12px rgba(6,24,43,.55);transition:transform .25s;border:1px solid var(--line)}
+.wa:hover{transform:translateY(-2px)}
+.wa i{width:42px;height:42px;border-radius:10px;background:#25D366;display:grid;place-items:center;flex:none}
+.wa svg{width:24px;height:24px;fill:#fff}
+.wa b{display:block;font-size:.86rem;line-height:1.1}.wa small{display:block;font:500 .7rem/1.2 var(--m);color:var(--muted);margin-top:3px}
+@media(max-width:600px){.wa{padding:8px}.wa span{display:none}}
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--dl,0s)}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+
+.kpi.mo{display:none}
+@media(max-width:640px){
+:root{--pad:76px}
+body{font-size:16px}
+.wrap{width:calc(100% - 40px)}
+.hero{min-height:100svh;background:var(--night)}
+.hero video{height:58%;bottom:auto;object-position:50% 18%}
+.hero::before{background:linear-gradient(180deg,rgba(6,24,43,.6) 0%,rgba(6,24,43,0) 16%,rgba(6,24,43,.1) 24%,rgba(6,24,43,.9) 40%,var(--night) 54%)}
+#cells{display:none}
+.ilus{top:84px;right:20px}
+.hero-in{padding:0 0 30px}
+.hero .lbl{font-size:.66rem}
+.hero h1{font-size:2.2rem;line-height:1.06;letter-spacing:-.04em;max-width:none;margin-top:14px}
+.hero h1 em{display:inline}
+.hero p.sub{font-size:1rem;margin-top:14px;max-width:34ch}
+.dk{display:none}
+.hero .btns{margin-top:22px}
+.hero .btn-gl{display:none}
+.hero .btn-or{width:100%;padding:17px 20px;border-radius:14px;font-size:1rem}
+.kpis{grid-template-columns:1fr 1fr!important;margin-top:26px;border-top:0;gap:0}
+.kpi,.kpi.mo{display:block;padding:14px 0 14px;border-top:1px solid rgba(182,212,225,.18)}
+.kpi:nth-child(odd){padding-right:14px}
+.kpi:nth-child(even){padding-left:14px;border-left:1px solid rgba(182,212,225,.18)}
+.kpi:last-child{grid-column:auto}
+.kpi b{font-size:1.75rem}
+.kpi span{font-size:.76rem;margin-top:6px}
+h2.h{font-size:2rem;line-height:1.06}
+.lede{font-size:1rem}
+.pillars,.tgrid,.ulist,.rev,.team{display:grid!important;grid-auto-flow:column;grid-auto-columns:84%;grid-template-columns:none!important;grid-template-rows:none!important;gap:12px!important;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding:4px 20px 20px;scroll-padding-inline:20px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.pillars::-webkit-scrollbar,.tgrid::-webkit-scrollbar,.ulist::-webkit-scrollbar,.rev::-webkit-scrollbar,.team::-webkit-scrollbar{display:none}
+.pillars>*,.tgrid>*,.ulist>*,.rev>*,.team>*{scroll-snap-align:start;opacity:1!important;transform:none!important}
+.tgrid>*{grid-column:auto!important;grid-row:auto!important}
+.tc .img,.tc.big .img{aspect-ratio:4/3}
+.pl{min-height:250px}
+.score,.q{min-height:260px}
+.team .ph,.team figure{aspect-ratio:4/5}
+.fs{padding:20px 0}
+.ex-row{padding:16px 18px}
+.facade{min-height:260px}
+.trust{padding:16px 0}
+}
+@media(max-width:640px){.rows a,.rows div{flex-direction:column;gap:3px;align-items:flex-start}.rows span{text-align:left}
+.wa{transform:translateY(160%)!important;transition:transform .45s cubic-bezier(.2,.7,.1,1)!important}.wa.on{transform:none!important}}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+<header class="hd" id="hd"><div class="hd-in">
+  <a class="hd-logo" href="#topo"><img src="logo-wordmark-white.png" alt="MellisLab Laboratório Veterinário"></a>
+  <nav class="nav" aria-label="Seções"><a href="#protocolo">Protocolo</a><a href="#tecnologia">Tecnologia</a><a href="#exames">Exames</a><a href="#como">Como funciona</a><a href="#unidades">Unidades</a><a href="#contato">Contato</a></nav>
+  <a class="hd-cta" href="https://wa.me/5554999367738?text=Ol%C3%A1%2C%20MellisLab!%20Vim%20pelo%20site." target="_blank" rel="noopener"><i></i>Falar com o lab</a>
+</div></header>
+
+<main id="topo">
+<section class="hero">
+  <video id="hv" autoplay muted loop playsinline preload="metadata" poster="video-lab-poster.jpg" aria-hidden="true" data-h="video-lab.mp4" data-v="video-lab-vertical.mp4" data-hp="video-lab-poster.jpg" data-vp="video-lab-vertical-poster.jpg"></video>
+  <canvas id="cells" aria-hidden="true"></canvas>
+  <span class="ilus">Vídeo ilustrativo</span>
+  <div class="wrap hero-in">
+    <span class="lbl">Laboratório veterinário · Serra Gaúcha</span>
+    <h1>Diagnóstico veterinário com respaldo técnico <em>de ponta a ponta.</em></h1>
+    <p class="sub">Coleta orientada, tecnologia exclusiva na Serra e validação humana em cada laudo.<span class="dk"> Em Caxias do Sul, Santa Cruz do Sul e Porto Alegre, com logística para todo o Brasil.</span></p>
+    <div class="btns"><a class="btn btn-or" href="https://wa.me/5554999367738?text=Ol%C3%A1%2C%20MellisLab!%20Vim%20pelo%20site." target="_blank" rel="noopener">Falar com o laboratório</a><a class="btn btn-gl" href="#protocolo">Conhecer o Protocolo Técnico</a></div>
+    <div class="kpis">
+      <div class="kpi"><b data-n="420" data-suf="+">0</b><span>clínicas e hospitais veterinários na Serra</span></div>
+      <div class="kpi"><b data-n="4">0</b><span>patologistas na rotina, com dupla validação</span></div>
+      <div class="kpi"><b>17025</b><span>ISO/IEC, acreditação Inmetro CRL 1634</span></div>
+      <div class="kpi mo"><b>4,9</b><span>no Google, 157 avaliações</span></div>
+    </div>
+  </div>
+</section>
+<div class="trust" aria-label="Instituições e acreditações"><div class="trust-t">
+  <span>Hospital Gatices · responsabilidade técnica</span><span>Hospital Vettie · laboratório exclusivo</span><span>UCS · assessoria técnica</span><span>ISO/IEC 17025</span><span>Inmetro RBLE CRL 1634</span><span>4,9 no Google · 157 avaliações</span>
+  <span>Hospital Gatices · responsabilidade técnica</span><span>Hospital Vettie · laboratório exclusivo</span><span>UCS · assessoria técnica</span><span>ISO/IEC 17025</span><span>Inmetro RBLE CRL 1634</span><span>4,9 no Google · 157 avaliações</span>
+</div></div>
+
+<section class="sec" id="protocolo">
+  <div class="wrap">
+    <div class="rv"><span class="lbl">Protocolo Técnico MellisLab</span><h2 class="h">Quatro pilares para um laudo em que você <em>confia</em>.</h2><p class="lede">Do tubo de coleta ao resultado, cada etapa tem um responsável e um padrão.</p></div>
+    <div class="pillars">
+      <article class="pl rv"><span class="n">01 / 04</span><h3>Coleta Técnica Assistida</h3><p>Protocolo por tipo de exame, orientações visuais para a equipe da clínica e canal direto para dúvidas.</p></article>
+      <article class="pl rv" style="--dl:.06s"><span class="n">02 / 04</span><h3>Tecnologia + Validação Humana</h3><p>IA (Symex) na leitura de lâminas e citologias, sempre com revisão dos patologistas.</p></article>
+      <article class="pl rv" style="--dl:.12s"><span class="n">03 / 04</span><h3>Suporte Clínico</h3><p>Canal técnico direto, discussão de casos e retorno ativo quando há alterações importantes.</p></article>
+      <article class="pl rv" style="--dl:.18s"><span class="n">04 / 04</span><h3>Infraestrutura Certificada</h3><p>ISO/IEC 17025, equipamentos exclusivos da Serra Gaúcha e presença em hospitais e universidades.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec tech" id="tecnologia">
+  <div class="wrap">
+    <div class="rv"><span class="lbl">Tecnologia</span><h2 class="h">Equipamento de grande porte, <em>olhar de especialista</em>.</h2><p class="lede">Parte do parque tecnológico só existe aqui na Serra Gaúcha.</p></div>
+    <div class="tgrid">
+      <article class="tc big rv"><div class="img"><img src="fotos/02_DSxqaYqCSew.jpg" alt="Analisador de quimioluminescência do MellisLab" loading="lazy" style="object-position:50% 70%"></div><div class="b"><span class="tag">Novidade · dosagens hormonais</span><h3>Quimioluminescência de grande porte</h3><p>Sistema automatizado de dosagem de hormônios e vitaminas, com imunoensaio quimioluminescente, em Caxias do Sul.</p></div></article>
+      <article class="tc big rv" style="--dl:.06s"><div class="img"><img src="fotos/01_DWbyGKzjUBe.jpg" alt="Curva de amplificação do setor de PCR Real Time" loading="lazy" style="object-position:50% 40%"></div><div class="b"><span class="tag">Inaugurado em março/2026</span><h3>PCR Real Time</h3><p>Setor próprio de biologia molecular para diagnósticos com mais precisão.</p></div></article>
+      <article class="tc rv"><div class="b"><span class="tag">Primeiro do Brasil</span><h3>IA na leitura remota de lâminas</h3><p>Primeiro laboratório do país com IA (Symex) na leitura remota de lâminas, revisada por patologistas.</p></div></article>
+      <article class="tc rv" style="--dl:.06s"><div class="b"><span class="tag">Exclusivo na Serra</span><h3>Microbiologia automatizada</h3><p>Equipamento exclusivo na Serra Gaúcha.</p><div class="mascot"><img src="fotos/04_DgF-aJ1v4ru.jpg" alt="Mascote tubo de coleta do MellisLab" loading="lazy"><span>Os mascotes das redes também explicam exames. Sério.</span></div></div></article>
+      <article class="tc rv" style="--dl:.12s"><div class="b"><span class="tag">Exclusivo na Serra</span><h3>Bioquímica seca</h3><p>Equipamento exclusivo na Serra Gaúcha.</p><div class="mascot"><img src="fotos/05_DgA01ITNXAp.jpg" alt="Mascote carrapato do MellisLab" loading="lazy"><span>Até o carrapato tem seu dia de fama.</span></div></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="exames">
+  <div class="wrap">
+    <div class="rv"><span class="lbl">Exames</span><h2 class="h">Encontre o exame, veja como <em>coletar</em>.</h2><p class="lede">O catálogo completo, com prazos e orientações de coleta, entra aqui com a lista oficial do laboratório.</p></div>
+    <div class="exams">
+      <div class="ex-list rv">
+        <div class="ex-row">Hormônios e vitaminas<span>quimioluminescência</span></div>
+        <div class="ex-row">Biologia molecular<span>PCR Real Time</span></div>
+        <div class="ex-row">Citologia e lâminas<span>IA + patologista</span></div>
+        <div class="ex-row">Microbiologia<span>automatizada</span></div>
+        <div class="ex-row">Bioquímica<span>bioquímica seca</span></div>
+        <div class="ex-row" style="color:var(--blue-2)">[LISTA DE EXAMES, PRAZOS E MATERIAL DE COLETA]<span>a enviar</span></div>
+      </div>
+      <div class="equi rv" style="--dl:.08s">
+        <div><span class="lbl" style="color:#fff">Equinos</span><h3 style="margin-top:16px">AIE e Mormo, com acreditação.</h3><p>Referência em exames de sanidade equina, com ISO/IEC 17025.</p></div>
+        <div class="seal"><b>CRL 1634</b>Inmetro · RBLE<br>ISO/IEC 17025</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="como" style="padding-top:0">
+  <div class="wrap">
+    <div class="rv"><span class="lbl">Como funciona</span><h2 class="h">Da clínica ao laudo, em <em>quatro passos</em>.</h2></div>
+    <div class="flow">
+      <article class="fs rv"><div><h3>Coleta orientada</h3><p>Protocolo por tipo de exame e orientações visuais para a equipe.</p></div></article>
+      <article class="fs rv" style="--dl:.06s"><div><h3>Envio e logística</h3><p>Logística para todo o Brasil.</p><span class="chip">[COMO SOLICITAR A COLETA]</span></div></article>
+      <article class="fs rv" style="--dl:.12s"><div><h3>Análise com dupla validação</h3><p>Tecnologia e IA, com revisão de patologistas na rotina diária.</p></div></article>
+      <article class="fs rv" style="--dl:.18s"><div><h3>Resultado e suporte</h3><p>Retorno ativo em alterações importantes e canal técnico para discutir o caso.</p><span class="chip">[LINK DO PORTAL DE RESULTADOS]</span></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec units" id="unidades">
+  <div class="wrap">
+    <div class="rv"><span class="lbl">Unidades</span><h2 class="h">Três cidades, <em>uma mesma</em> régua técnica.</h2></div>
+    <div class="ugrid">
+      <div class="map rv" role="img" aria-label="Mapa estilizado com as unidades de Caxias do Sul, Santa Cruz do Sul e Porto Alegre">
+        <svg viewBox="0 0 600 420" preserveAspectRatio="xMidYMid meet">
+          <defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="rgba(182,212,225,.18)"/></pattern></defs>
+          <rect width="600" height="420" fill="url(#g)"/>
+          <path d="M120 260 C 220 150, 330 120, 430 120 M430 120 C 430 200, 420 250, 400 300 M120 260 C 220 280, 320 300, 400 300" fill="none" stroke="rgba(182,212,225,.35)" stroke-width="1.5" stroke-dasharray="4 6"/>
+          <g><circle class="pin-r" cx="430" cy="120" r="10"/><circle class="pin" cx="430" cy="120" r="7"/><text x="448" y="116">Caxias do Sul</text><text class="s" x="448" y="132">SEDE</text></g>
+          <g><circle class="pin-r" cx="120" cy="260" r="10" style="animation-delay:.8s"/><circle class="pin" cx="120" cy="260" r="7"/><text x="70" y="292">Santa Cruz do Sul</text></g>
+          <g><circle class="pin-r" cx="400" cy="300" r="10" style="animation-delay:1.6s"/><circle class="pin" cx="400" cy="300" r="7"/><text x="418" y="304">Porto Alegre</text><text class="s" x="418" y="320">HOSPITAL VETTIE</text></g>
+          <text class="s" x="24" y="398">LOGÍSTICA PARA TODO O BRASIL</text>
+        </svg>
+      </div>
+      <div class="ulist">
+        <article class="u rv"><div class="t"><h3>Caxias do Sul</h3><span>Sede</span></div><p>Rua Mariano Mazzochi, 1154, Cruzeiro.<br>Seg a sex 8h30–12h e 13h30–18h30 · Sáb 9h–12h e 13h30–16h.</p></article>
+        <article class="u rv" style="--dl:.06s"><div class="t"><h3>Santa Cruz do Sul</h3><span>Unidade</span></div><span class="chip">[ENDEREÇO E HORÁRIO A CONFIRMAR]</span></article>
+        <article class="u rv" style="--dl:.12s"><div class="t"><h3>Porto Alegre</h3><span>Unidade</span></div><p>Laboratório exclusivo do Hospital Vettie.</p><span class="chip">[ENDEREÇO E HORÁRIO A CONFIRMAR]</span></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="rv"><span class="lbl">Avaliações</span><h2 class="h">Nota de quem usa <em>todo dia</em>.</h2></div>
+    <div class="rev">
+      <div class="score rv"><div><b>4,9</b><div class="st">★★★★★</div></div><small>157 avaliações no Google</small></div>
+      <div class="q ph rv" style="--dl:.06s">[DEPOIMENTO REAL DO GOOGLE 1]</div>
+      <div class="q ph rv" style="--dl:.12s">[DEPOIMENTO REAL DO GOOGLE 2]</div>
+      <div class="q ph rv" style="--dl:.18s">[DEPOIMENTO REAL DO GOOGLE 3]</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="rv"><span class="lbl">Bastidores</span><h2 class="h">Técnico no laudo, <em>leve</em> no atendimento.</h2><p class="lede">Nas redes, quem recebe os pacientes é a Avelã. E se chegar com medo, a gente fica pertinho.</p></div>
+    <div class="team">
+      <figure class="rv"><img src="fotos/03_DgIOl3Gh8gt.jpg" alt="Avelã, a gata recepcionista do MellisLab" loading="lazy" style="object-position:50% 35%"><figcaption>Avelã, a recepcionista</figcaption></figure>
+      <div class="ph rv" style="--dl:.06s">[FOTO DA EQUIPE TÉCNICA]</div>
+      <div class="ph rv" style="--dl:.12s">[FOTO DO LABORATÓRIO]</div>
+      <figure class="rv" style="--dl:.18s"><img src="fotos/07_Df-QBnFFejc.jpg" alt="Mascote chocolate do MellisLab" loading="lazy"><figcaption>Mascotes que explicam riscos reais</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec contact" id="contato">
+  <div class="wrap">
+    <div class="rv"><span class="lbl">Contato</span><h2 class="h">Fale com o <em>laboratório</em>.</h2></div>
+    <div class="cgrid">
+      <div class="cc rv"><h3>Canais</h3><div class="rows">
+        <a href="https://wa.me/5554999367738?text=Ol%C3%A1%2C%20MellisLab!%20Vim%20pelo%20site." target="_blank" rel="noopener">WhatsApp<span>(54) 99936-7738</span></a>
+        <a href="tel:+555430216344">Telefone<span>(54) 3021-6344</span></a>
+        <a href="mailto:contato@mellislab.com.br">Contato<span>contato@mellislab.com.br</span></a>
+        <a href="mailto:qualidade@mellislab.com.br">Qualidade<span>qualidade@mellislab.com.br</span></a>
+        <a href="https://www.instagram.com/mellislab/" target="_blank" rel="noopener">Instagram<span>@mellislab</span></a>
+      </div></div>
+      <div class="cc rv" style="--dl:.06s"><h3>Sede · Caxias do Sul</h3><div class="rows">
+        <div>Endereço<span>Rua Mariano Mazzochi, 1154<br>Cruzeiro</span></div>
+        <div>Seg a sex<span>8h30–12h<br>13h30–18h30</span></div>
+        <div>Sábado<span>9h–12h<br>13h30–16h</span></div>
+      </div><a class="btn btn-or" style="margin-top:20px" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Rua+Mariano+Mazzochi%2C+1154%2C+Caxias+do+Sul">Como chegar</a></div>
+      <div class="facade rv" style="--dl:.12s"><img src="fotos/08_Dfp8dOJq4HJ.jpg" alt="Fachada do MellisLab em Caxias do Sul" loading="lazy"><span>Fachada · Caxias do Sul</span></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft"><div class="wrap">
+  <img src="logo-wordmark-white.png" alt="MellisLab">
+  <p>Mellis Serviços Veterinários Ltda. · Caxias do Sul · Santa Cruz do Sul · Porto Alegre<br>ISO/IEC 17025 · Inmetro RBLE CRL 1634 · <a href="https://www.instagram.com/mellislab/" target="_blank" rel="noopener">@mellislab</a></p>
+  <p class="credit">Esboço por Dev Bossle · <a href="https://devbossle.com.br">devbossle.com.br</a></p>
+</div></footer>
+
+<a class="wa" href="https://wa.me/5554999367738?text=Ol%C3%A1%2C%20MellisLab!%20Vim%20pelo%20site." target="_blank" rel="noopener" aria-label="WhatsApp do MellisLab"><i><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3.2A12.8 12.8 0 0 0 4.9 22.4L3 29l6.8-1.8A12.8 12.8 0 1 0 16 3.2zm0 23.4c-2 0-4-.6-5.8-1.6l-.4-.2-4 1 1.1-3.9-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.6-1.6-1-.8-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.6l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.8.4-.3.3-1.1 1.1-1.1 2.6s1.1 3 1.3 3.3c.2.2 2.2 3.4 5.4 4.7 2.7 1.1 3.2.9 3.8.8.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.2-.6-.4z"/></svg></i><span><b>Falar no WhatsApp</b><small>(54) 99936-7738</small></span></a>
+
+<script>
+(()=>{const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,$=id=>document.getElementById(id);
+const hd=$('hd');const wa=document.querySelector('.wa');const sc=()=>{hd.classList.toggle('sm',scrollY>60);wa&&wa.classList.toggle('on',scrollY>innerHeight*.55)};addEventListener('scroll',sc,{passive:true});sc();
+// vídeo: vertical no celular, horizontal no desktop; fallback Pexels
+const v=$('hv'),mob=matchMedia('(max-width:700px) and (orientation:portrait)').matches;
+const local=mob?v.dataset.v:v.dataset.h,remote=mob?'https://videos.pexels.com/video-files/8490426/8490426-hd_1080_1920_25fps.mp4':'https://videos.pexels.com/video-files/9430487/9430487-hd_1280_720_25fps.mp4';
+v.poster=mob?v.dataset.vp:v.dataset.hp;
+['hero.mp4',local,remote].forEach(s=>{const e=document.createElement('source');e.src=s;e.type='video/mp4';v.appendChild(e)});
+if(reduce)v.removeAttribute('autoplay');else v.play().catch(()=>{});
+// reveal + contadores
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target)}),{threshold:.12});document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.querySelectorAll('[data-n]').forEach(b=>{const n=+b.dataset.n,s=b.dataset.suf||'';if(reduce){b.textContent=n+s;return}const t0=performance.now()+400;const st=k=>{const x=Math.max(0,Math.min(1,(k-t0)/1800));b.textContent=Math.round(n*(1-Math.pow(1-x,4)))+s;if(x<1)requestAnimationFrame(st)};requestAnimationFrame(st)});
+// células
+const c=$('cells'),x=c.getContext('2d');let W,H,D=Math.min(devicePixelRatio||1,2),P=[];
+function rs(){W=c.width=c.offsetWidth*D;H=c.height=c.offsetHeight*D;P=Array.from({length:Math.round(Math.min(46,W/(40*D)))},()=>({x:Math.random()*W,y:Math.random()*H,r:(6+Math.random()*22)*D,vx:(Math.random()-.5)*.18*D,vy:(Math.random()-.5)*.18*D,ph:Math.random()*6.28,o:Math.random()<.18}))}
+function draw(t){x.clearRect(0,0,W,H);for(const p of P){p.x+=p.vx;p.y+=p.vy;if(p.x<-40)p.x=W+40;if(p.x>W+40)p.x=-40;if(p.y<-40)p.y=H+40;if(p.y>H+40)p.y=-40;const r=p.r*(1+.06*Math.sin(t/900+p.ph));x.beginPath();x.arc(p.x,p.y,r,0,6.28);x.strokeStyle=p.o?'rgba(249,110,3,.35)':'rgba(182,212,225,.22)';x.lineWidth=1.2*D;x.stroke();x.beginPath();x.arc(p.x+r*.25,p.y-r*.2,r*.28,0,6.28);x.fillStyle=p.o?'rgba(249,110,3,.18)':'rgba(182,212,225,.12)';x.fill()}if(!reduce)requestAnimationFrame(draw)}
+rs();addEventListener('resize',rs);requestAnimationFrame(draw);
+})();
+</script>
+</body>
+</html>
